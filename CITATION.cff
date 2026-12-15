@@ -13,6 +13,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-2710-0816"
     affiliation: "Jilin University"
 version: "1.0.0"
+doi: "10.5281/zenodo.25219451"
+date-released: "2026-12-15"
 license: MIT
 repository-code: "https://github.com/dyoweroig/DentalTraitRecorder"
 keywords:

@@ -1,5 +1,7 @@
 <img src="branding/dtr-lockup-light.png" alt="Dental Trait Recorder" width="420">
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25219451.svg)](https://doi.org/10.5281/zenodo.25219451)
+
 Dental Trait Recorder is a free app for scoring dental morphology with ASUDAS, the Arizona State University Dental Anthropology System. You choose a tooth, tap the drawing that matches each trait, and get an Excel file that is ready to analyse. It is meant for people who study teeth in collections, in the field or in class, and it does not assume you know the codes by heart.
 
 ![Recording an upper right first molar](docs/images/entry.png)
@@ -43,7 +45,9 @@ Recording, Excel and backups have been used on Windows, and the workbook has bee
 
 ## How to cite
 
-> Dyowe Roig, A. E. (2026). Dental Trait Recorder (version 1.0.0).
+> Dyowe Roig, A. E. (2026). Dental Trait Recorder (version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25219451
+
+This DOI always leads to the newest version. Version 1.0.0 on its own is https://doi.org/10.5281/zenodo.25219452.
 
 GitHub's "Cite this repository" button gives it in other formats. Please cite as well the breakpoints and the scoring system you used:
 
