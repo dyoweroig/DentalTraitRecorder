@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+
+# Flutter / Dart
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/build/
+app/.idea/
+*.iml
+
+# Never commit team credentials or local data
+app/cloud_config.json
+*.sqlite
+!app/test/fixtures/*.sqlite
+
+# Signing and releases
+app/android/key.properties
+*.jks
+*.keystore
+dist/

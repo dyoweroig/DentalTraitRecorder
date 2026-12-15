@@ -1,0 +1,2925 @@
+[
+ {
+  "id": "winging",
+  "name": "Winging",
+  "group": "Incisors",
+  "teeth": "UI1",
+  "key_tooth": "UI1",
+  "view": "incisal view of both UI1",
+  "source": "Turner et al. 1991; Scott & Irish 2017 ch. 1",
+  "grades": [
+   {
+    "grade": "1A",
+    "code": 1,
+    "label": "1 = 1A",
+    "definition": "Both central incisors turn mesiolingually and the angle between them is more than 20°.",
+    "svg": "assets/traits/svg/winging__1.svg"
+   },
+   {
+    "grade": "1B",
+    "code": 2,
+    "label": "2 = 1B",
+    "definition": "Both central incisors turn mesiolingually, but the angle between them is under 20°.",
+    "svg": "assets/traits/svg/winging__2.svg"
+   },
+   {
+    "grade": "2",
+    "code": 3,
+    "label": "3 = 2",
+    "definition": "Only one of the two central incisors is turned.",
+    "svg": "assets/traits/svg/winging__3.svg"
+   },
+   {
+    "grade": "3",
+    "code": 4,
+    "label": "4 = 3",
+    "definition": "Both incisors sit flat along the line of the arch.",
+    "svg": "assets/traits/svg/winging__4.svg"
+   },
+   {
+    "grade": "4",
+    "code": 5,
+    "label": "5 = 4",
+    "definition": "One or both incisors turn the other way, distolingually (counter-winging).",
+    "svg": "assets/traits/svg/winging__5.svg"
+   }
+  ],
+  "breakpoint": "Bilateral winging (1A and 1B together).",
+  "irish2020": "1A–1B",
+  "note": "Scott & Irish (2017) also describe a scale based on the angle between the two incisors (0 at 180° or more, 1 at 160–180°, 2 at 135–159°, 3 under 135°). The app keeps the Turner scale, which is the one used in published frequency tables.",
+  "level": "tooth",
+  "applies": [
+   "UI1"
+  ],
+  "key_teeth": [
+   "UI1"
+  ],
+  "nominal": false,
+  "renumbered": true,
+  "irish2020_codes": {
+   "UI1": [
+    1,
+    2
+   ]
+  }
+ },
+ {
+  "id": "labial_convexity",
+  "name": "Labial convexity",
+  "group": "Incisors",
+  "teeth": "UI1",
+  "key_tooth": "UI1",
+  "view": "incisal view",
+  "source": "Nichol et al. 1984; Scott & Irish 2017 ch. 2",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The labial face is flat when seen from the incisal edge.",
+    "svg": "assets/traits/svg/labial_convexity__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "The labial face has a faint curve.",
+    "svg": "assets/traits/svg/labial_convexity__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "The labial face has a weak curve.",
+    "svg": "assets/traits/svg/labial_convexity__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "The labial face has a moderate curve.",
+    "svg": "assets/traits/svg/labial_convexity__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "The labial face has a strong curve.",
+    "svg": "assets/traits/svg/labial_convexity__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "A very strong curve, as seen in early hominins. This grade is not on the plaque.",
+    "svg": "assets/traits/svg/labial_convexity__5.svg"
+   }
+  ],
+  "breakpoint": "Not given in the book.",
+  "irish2020": "2–4",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UI1"
+  ],
+  "key_teeth": [
+   "UI1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UI1": [
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ {
+  "id": "shoveling",
+  "name": "Shoveling",
+  "group": "Incisors",
+  "teeth": "UI1, UI2",
+  "key_tooth": "UI1",
+  "view": "lingual + incisal view",
+  "source": "Scott 1973; Scott & Irish 2017 ch. 4",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The lingual face is more or less flat. The plaque still shows very faint ridges.",
+    "svg": "assets/traits/svg/shoveling__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "You can see the mesial and distal marginal ridges, but they are faint.",
+    "svg": "assets/traits/svg/shoveling__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "The ridges stand out more and run further down toward the cingulum.",
+    "svg": "assets/traits/svg/shoveling__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "The ridges nearly meet at the cingulum.",
+    "svg": "assets/traits/svg/shoveling__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "Well developed ridges that come together at the cingulum.",
+    "svg": "assets/traits/svg/shoveling__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "Stronger ridges that meet at the cingulum.",
+    "svg": "assets/traits/svg/shoveling__5.svg"
+   },
+   {
+    "grade": "6",
+    "code": 6,
+    "label": "6",
+    "definition": "Strong ridges that meet at the cingulum and almost fold over the lingual fossa.",
+    "svg": "assets/traits/svg/shoveling__6.svg"
+   },
+   {
+    "grade": "7",
+    "code": 7,
+    "label": "7",
+    "definition": "More than grade 6. On UI2 the crown looks like a barrel, with the ridges meeting near the incisal edge.",
+    "svg": "assets/traits/svg/shoveling__7.svg"
+   }
+  ],
+  "breakpoint": "2+ or 3+. Leave it unscored once a quarter to a third of the crown has worn away.",
+  "irish2020": "3–6",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UI1",
+   "UI2"
+  ],
+  "key_teeth": [
+   "UI1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UI1": [
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "double_shoveling",
+  "name": "Double shoveling",
+  "group": "Incisors",
+  "teeth": "UI1, UI2",
+  "key_tooth": "UI1",
+  "view": "labial view",
+  "source": "Turner et al. 1991; Scott & Irish 2017 ch. 5",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The labial face is smooth.",
+    "svg": "assets/traits/svg/double_shoveling__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "Very faint ridging, usually easier to see on the mesial side.",
+    "svg": "assets/traits/svg/double_shoveling__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "Faint ridges, a little clearer than in grade 1.",
+    "svg": "assets/traits/svg/double_shoveling__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "You can feel the ridges with a fingertip.",
+    "svg": "assets/traits/svg/double_shoveling__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "The ridges cover at least half the height of the crown.",
+    "svg": "assets/traits/svg/double_shoveling__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "The ridges run all the way from the incisal edge to the cervical line.",
+    "svg": "assets/traits/svg/double_shoveling__5.svg"
+   },
+   {
+    "grade": "6",
+    "code": 6,
+    "label": "6",
+    "definition": "Very strong mesial and distal ridges on the labial face.",
+    "svg": "assets/traits/svg/double_shoveling__6.svg"
+   }
+  ],
+  "breakpoint": "2+.",
+  "irish2020": "2–6",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UI1",
+   "UI2"
+  ],
+  "key_teeth": [
+   "UI1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UI1": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "interruption_groove",
+  "name": "Interruption groove",
+  "group": "Incisors",
+  "teeth": "UI1, UI2",
+  "key_tooth": "UI2",
+  "view": "lingual view",
+  "source": "Turner 1967; Scott & Irish 2017 ch. 6",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "No groove cuts the marginal ridges or the cingulum.",
+    "svg": "assets/traits/svg/interruption_groove__0.svg"
+   },
+   {
+    "grade": "M",
+    "code": 1,
+    "label": "1 = M",
+    "definition": "A groove cuts across the mesial marginal ridge.",
+    "svg": "assets/traits/svg/interruption_groove__1.svg"
+   },
+   {
+    "grade": "D",
+    "code": 2,
+    "label": "2 = D",
+    "definition": "A groove cuts across the distal marginal ridge.",
+    "svg": "assets/traits/svg/interruption_groove__2.svg"
+   },
+   {
+    "grade": "MD",
+    "code": 3,
+    "label": "3 = MD",
+    "definition": "Both marginal ridges are cut by a groove.",
+    "svg": "assets/traits/svg/interruption_groove__3.svg"
+   },
+   {
+    "grade": "Med",
+    "code": 4,
+    "label": "4 = Med",
+    "definition": "The groove crosses the middle of the cingulum and may carry on down the root.",
+    "svg": "assets/traits/svg/interruption_groove__4.svg"
+   }
+  ],
+  "breakpoint": "Any groove counts as present.",
+  "irish2020": "any groove",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UI1",
+   "UI2"
+  ],
+  "key_teeth": [
+   "UI2"
+  ],
+  "nominal": true,
+  "renumbered": true,
+  "irish2020_codes": {
+   "UI2": [
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ {
+  "id": "tuberculum_dentale",
+  "name": "Tuberculum dentale",
+  "group": "Incisors",
+  "teeth": "UI1, UI2",
+  "key_tooth": "UI2",
+  "view": "lingual view",
+  "source": "Turner et al. 1991; Scott & Irish 2017 ch. 7",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The cingulum is smooth, with no ridges.",
+    "svg": "assets/traits/svg/tuberculum_dentale__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A single faint ridge.",
+    "svg": "assets/traits/svg/tuberculum_dentale__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "Two faint ridges, or one moderate one.",
+    "svg": "assets/traits/svg/tuberculum_dentale__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "One moderate ridge with a faint one, or a single strong ridge.",
+    "svg": "assets/traits/svg/tuberculum_dentale__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "Two moderate ridges, or one faint and one strong.",
+    "svg": "assets/traits/svg/tuberculum_dentale__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "One moderate ridge and one strong ridge.",
+    "svg": "assets/traits/svg/tuberculum_dentale__5.svg"
+   },
+   {
+    "grade": "6",
+    "code": 6,
+    "label": "6",
+    "definition": "Two strong ridges, or three faint or moderate ones.",
+    "svg": "assets/traits/svg/tuberculum_dentale__6.svg"
+   }
+  ],
+  "breakpoint": "2+.",
+  "irish2020": "2–6",
+  "note": "The same scale is used on UI1 and UI2.",
+  "level": "tooth",
+  "applies": [
+   "UI1",
+   "UI2"
+  ],
+  "key_teeth": [
+   "UI2"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UI2": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "ui2_variants",
+  "name": "Upper lateral incisor variants",
+  "group": "Incisors",
+  "teeth": "UI2",
+  "key_tooth": "UI2",
+  "view": "lingual view",
+  "source": "Scott & Irish 2017 ch. 23",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "UI2 has its usual shape and size.",
+    "svg": "assets/traits/svg/ui2_variants__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "Usual shape, but small: less than half as wide as UI1.",
+    "svg": "assets/traits/svg/ui2_variants__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "UI2 never formed (congenital absence).",
+    "svg": "assets/traits/svg/ui2_variants__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "A peg: a small cone, usually with nothing else on it.",
+    "svg": "assets/traits/svg/ui2_variants__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "A talon cusp, built like a tuberculum dentale but much bigger.",
+    "svg": "assets/traits/svg/ui2_variants__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "Triform: a large lingual structure that reaches from the cingulum up to the incisal edge.",
+    "svg": "assets/traits/svg/ui2_variants__5.svg"
+   },
+   {
+    "grade": "6",
+    "code": 6,
+    "label": "6",
+    "definition": "Some other odd shape not covered above.",
+    "svg": "assets/traits/svg/ui2_variants__6.svg"
+   }
+  ],
+  "breakpoint": "These forms are not a ranked scale. Report them together or one by one.",
+  "irish2020": "1 or 3 (reduced or peg)",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UI2"
+  ],
+  "key_teeth": [
+   "UI2"
+  ],
+  "nominal": true,
+  "renumbered": true,
+  "irish2020_codes": {
+   "UI2": [
+    1,
+    3
+   ]
+  }
+ },
+ {
+  "id": "midline_diastema",
+  "name": "Midline diastema",
+  "group": "Incisors",
+  "teeth": "UI1",
+  "key_tooth": "UI1",
+  "view": "labial view",
+  "source": "Lavelle 1970; Scott & Irish 2017 ch. 26",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The gap between the two UI1s is under 0.5 mm.",
+    "svg": "assets/traits/svg/midline_diastema__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "The gap is 0.5 mm or wider.",
+    "svg": "assets/traits/svg/midline_diastema__1.svg"
+   }
+  ],
+  "breakpoint": "Presence. Measure with needle-point calipers halfway between the neck and the incisal edge.",
+  "irish2020": "≥ 0.5 mm",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UI1"
+  ],
+  "key_teeth": [
+   "UI1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UI1": [
+    1
+   ]
+  }
+ },
+ {
+  "id": "mesial_canine_ridge",
+  "name": "Mesial canine ridge (Bushman canine)",
+  "group": "Canines",
+  "teeth": "UC",
+  "key_tooth": "UC",
+  "view": "lingual view",
+  "source": "Morris 1975; Scott & Irish 2017 ch. 8",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The mesial and distal lingual ridges are the same size, and neither is joined to the tuberculum dentale.",
+    "svg": "assets/traits/svg/mesial_canine_ridge__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "The mesial ridge is bigger than the distal one and only loosely joined to the tuberculum dentale.",
+    "svg": "assets/traits/svg/mesial_canine_ridge__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "The mesial ridge is bigger and moderately joined to the tuberculum dentale.",
+    "svg": "assets/traits/svg/mesial_canine_ridge__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "The mesial ridge is much bigger and fully merges with the tuberculum dentale.",
+    "svg": "assets/traits/svg/mesial_canine_ridge__3.svg"
+   }
+  ],
+  "breakpoint": "1+.",
+  "irish2020": "1–3",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UC"
+  ],
+  "key_teeth": [
+   "UC"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UC": [
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ {
+  "id": "distal_accessory_ridge",
+  "name": "Distal accessory ridge",
+  "group": "Canines",
+  "teeth": "UC, LC",
+  "key_tooth": "UC",
+  "view": "lingual view",
+  "source": "Scott 1973, 1977; Scott & Irish 2017 ch. 9",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "No ridge between the distal marginal ridge and the central ridge.",
+    "svg": "assets/traits/svg/distal_accessory_ridge__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A very faint ridge. You will only see it on unworn teeth, and the upper canine plaque has no example.",
+    "svg": "assets/traits/svg/distal_accessory_ridge__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "A slight ridge.",
+    "svg": "assets/traits/svg/distal_accessory_ridge__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "A moderate ridge.",
+    "svg": "assets/traits/svg/distal_accessory_ridge__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "A strong ridge.",
+    "svg": "assets/traits/svg/distal_accessory_ridge__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "A very strong ridge.",
+    "svg": "assets/traits/svg/distal_accessory_ridge__5.svg"
+   }
+  ],
+  "breakpoint": "2+.",
+  "irish2020": "2–5",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UC",
+   "LC"
+  ],
+  "key_teeth": [
+   "UC"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UC": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "id": "lc_root_number",
+  "name": "Lower canine root number",
+  "group": "Canines",
+  "teeth": "LC",
+  "key_tooth": "LC",
+  "view": "mesial view",
+  "source": "Scott & Irish 2017 ch. 39",
+  "grades": [
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A single root. It may carry grooves between its buccal and lingual halves.",
+    "svg": "assets/traits/svg/lc_root_number__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "Two roots: the buccal and lingual parts are separate for at least a quarter to a third of the root length.",
+    "svg": "assets/traits/svg/lc_root_number__2.svg"
+   }
+  ],
+  "breakpoint": "Any two separate roots.",
+  "irish2020": "2",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "LC"
+  ],
+  "key_teeth": [
+   "LC"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "LC": [
+    2
+   ]
+  }
+ },
+ {
+  "id": "premolar_ridge_mesial",
+  "name": "Premolar accessory ridge, mesial",
+  "group": "Premolars",
+  "teeth": "UP1, UP2, LP1, LP2",
+  "key_tooth": "UP2",
+  "view": "occlusal view",
+  "source": "Burnett et al. 2010; Scott & Irish 2017 ch. 10",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "No accessory ridge on the mesial slope of the buccal cusp.",
+    "svg": "assets/traits/svg/premolar_ridge_mesial__0.svg"
+   },
+   {
+    "grade": "T",
+    "code": 1,
+    "label": "1 = T",
+    "definition": "A short ridge that stops before it reaches the sagittal sulcus.",
+    "svg": "assets/traits/svg/premolar_ridge_mesial__1.svg"
+   },
+   {
+    "grade": "1",
+    "code": 2,
+    "label": "2 = 1",
+    "definition": "A faint ridge that runs unbroken down to the sagittal sulcus.",
+    "svg": "assets/traits/svg/premolar_ridge_mesial__2.svg"
+   },
+   {
+    "grade": "2",
+    "code": 3,
+    "label": "3 = 2",
+    "definition": "A thin, unbroken ridge.",
+    "svg": "assets/traits/svg/premolar_ridge_mesial__3.svg"
+   },
+   {
+    "grade": "3",
+    "code": 4,
+    "label": "4 = 3",
+    "definition": "A fairly thick, unbroken ridge.",
+    "svg": "assets/traits/svg/premolar_ridge_mesial__4.svg"
+   },
+   {
+    "grade": "4",
+    "code": 5,
+    "label": "5 = 4",
+    "definition": "A thick, unbroken ridge.",
+    "svg": "assets/traits/svg/premolar_ridge_mesial__5.svg"
+   }
+  ],
+  "breakpoint": "2+.",
+  "irish2020": null,
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UP3",
+   "UP4",
+   "LP3",
+   "LP4"
+  ],
+  "key_teeth": [
+   "UP4"
+  ],
+  "nominal": false,
+  "renumbered": true,
+  "irish2020_codes": {}
+ },
+ {
+  "id": "premolar_ridge_distal",
+  "name": "Premolar accessory ridge, distal",
+  "group": "Premolars",
+  "teeth": "UP1, UP2, LP1, LP2",
+  "key_tooth": "UP2",
+  "view": "occlusal view",
+  "source": "Burnett et al. 2010; Scott & Irish 2017 ch. 10",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "No accessory ridge on the distal slope of the buccal cusp.",
+    "svg": "assets/traits/svg/premolar_ridge_distal__0.svg"
+   },
+   {
+    "grade": "T",
+    "code": 1,
+    "label": "1 = T",
+    "definition": "A short ridge that stops before it reaches the sagittal sulcus.",
+    "svg": "assets/traits/svg/premolar_ridge_distal__1.svg"
+   },
+   {
+    "grade": "1",
+    "code": 2,
+    "label": "2 = 1",
+    "definition": "A faint ridge that runs unbroken down to the sagittal sulcus.",
+    "svg": "assets/traits/svg/premolar_ridge_distal__2.svg"
+   },
+   {
+    "grade": "2",
+    "code": 3,
+    "label": "3 = 2",
+    "definition": "A thin, unbroken ridge.",
+    "svg": "assets/traits/svg/premolar_ridge_distal__3.svg"
+   },
+   {
+    "grade": "3",
+    "code": 4,
+    "label": "4 = 3",
+    "definition": "A fairly thick, unbroken ridge.",
+    "svg": "assets/traits/svg/premolar_ridge_distal__4.svg"
+   },
+   {
+    "grade": "4",
+    "code": 5,
+    "label": "5 = 4",
+    "definition": "A thick, unbroken ridge.",
+    "svg": "assets/traits/svg/premolar_ridge_distal__5.svg"
+   }
+  ],
+  "breakpoint": "2+.",
+  "irish2020": null,
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UP3",
+   "UP4",
+   "LP3",
+   "LP4"
+  ],
+  "key_teeth": [
+   "UP4"
+  ],
+  "nominal": false,
+  "renumbered": true,
+  "irish2020_codes": {}
+ },
+ {
+  "id": "premolar_accessory_cusps",
+  "name": "Premolar accessory cusps",
+  "group": "Premolars",
+  "teeth": "UP1, UP2",
+  "key_tooth": "UP1",
+  "view": "occlusal view",
+  "source": "Turner 1967; Scott & Irish 2017 ch. 11",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "No extra cusp.",
+    "svg": "assets/traits/svg/premolar_accessory_cusps__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A clear mesial accessory cusp, with a tip you can feel.",
+    "svg": "assets/traits/svg/premolar_accessory_cusps__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "A clear distal accessory cusp.",
+    "svg": "assets/traits/svg/premolar_accessory_cusps__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "Both a mesial and a distal accessory cusp.",
+    "svg": "assets/traits/svg/premolar_accessory_cusps__3.svg"
+   }
+  ],
+  "breakpoint": "Any accessory cusp, as long as grooves set it apart from both main cusps.",
+  "irish2020": null,
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UP3",
+   "UP4"
+  ],
+  "key_teeth": [
+   "UP3"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {}
+ },
+ {
+  "id": "distosagittal_ridge",
+  "name": "Distosagittal ridge (Uto-Aztecan premolar)",
+  "group": "Premolars",
+  "teeth": "UP1",
+  "key_tooth": "UP1",
+  "view": "occlusal view",
+  "source": "Morris et al. 1978; Scott & Irish 2017 ch. 12",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "Not present.",
+    "svg": "assets/traits/svg/distosagittal_ridge__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "The buccal cusp is twisted strongly toward distal. A ridge runs from it to the distal margin, with a pit or sulcus next to the ridge.",
+    "svg": "assets/traits/svg/distosagittal_ridge__1.svg"
+   }
+  ],
+  "breakpoint": "Presence.",
+  "irish2020": null,
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UP3"
+  ],
+  "key_teeth": [
+   "UP3"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {}
+ },
+ {
+  "id": "odontome",
+  "name": "Odontome",
+  "group": "Premolars",
+  "teeth": "UP1, UP2, LP1, LP2",
+  "key_tooth": "—",
+  "view": "occlusal view",
+  "source": "Turner et al. 1991",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "Not present.",
+    "svg": "assets/traits/svg/odontome__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A small spike of enamel stands in the central sulcus.",
+    "svg": "assets/traits/svg/odontome__1.svg"
+   }
+  ],
+  "breakpoint": "Presence.",
+  "irish2020": "present",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UP3",
+   "UP4",
+   "LP3",
+   "LP4"
+  ],
+  "key_teeth": [
+   "UP3",
+   "UP4",
+   "LP3",
+   "LP4"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UP3": [
+    1
+   ],
+   "UP4": [
+    1
+   ],
+   "LP3": [
+    1
+   ],
+   "LP4": [
+    1
+   ]
+  }
+ },
+ {
+  "id": "up_root_number",
+  "name": "Upper premolar root number",
+  "group": "Premolars",
+  "teeth": "UP1, UP2",
+  "key_tooth": "UP1",
+  "view": "mesial view",
+  "source": "Turner 1981; Scott & Irish 2017 ch. 21",
+  "grades": [
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "One root. Grooves may mark the root cones, but they never separate.",
+    "svg": "assets/traits/svg/up_root_number__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "Two roots, buccal and lingual, apart for a quarter to a third of the root length.",
+    "svg": "assets/traits/svg/up_root_number__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "Three roots: the buccal root is split in two and there is one lingual root.",
+    "svg": "assets/traits/svg/up_root_number__3.svg"
+   }
+  ],
+  "breakpoint": "Two or three roots.",
+  "irish2020": "2+",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UP3",
+   "UP4"
+  ],
+  "key_teeth": [
+   "UP3"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UP3": [
+    2,
+    3
+   ]
+  }
+ },
+ {
+  "id": "lingual_cusp_variation",
+  "name": "Lower premolar lingual cusps",
+  "group": "Premolars",
+  "teeth": "LP1, LP2",
+  "key_tooth": "LP2",
+  "view": "occlusal view",
+  "source": "Scott 1973; Scott & Irish 2017 ch. 27",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "One lingual cusp (plaque grade 0).",
+    "svg": "assets/traits/svg/lingual_cusp_variation__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "One lingual cusp (plaque grade 1).",
+    "svg": "assets/traits/svg/lingual_cusp_variation__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "Two lingual cusps; the mesial one is much the bigger (plaque grade 2).",
+    "svg": "assets/traits/svg/lingual_cusp_variation__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "Two lingual cusps (plaque grade 3).",
+    "svg": "assets/traits/svg/lingual_cusp_variation__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "Two lingual cusps (plaque grade 4).",
+    "svg": "assets/traits/svg/lingual_cusp_variation__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "Two lingual cusps of about the same size (plaque grade 5).",
+    "svg": "assets/traits/svg/lingual_cusp_variation__5.svg"
+   },
+   {
+    "grade": "6",
+    "code": 6,
+    "label": "6",
+    "definition": "Two lingual cusps (plaque grade 6).",
+    "svg": "assets/traits/svg/lingual_cusp_variation__6.svg"
+   },
+   {
+    "grade": "7",
+    "code": 7,
+    "label": "7",
+    "definition": "Two lingual cusps; the distal one is bigger (plaque grade 7).",
+    "svg": "assets/traits/svg/lingual_cusp_variation__7.svg"
+   },
+   {
+    "grade": "8",
+    "code": 8,
+    "label": "8",
+    "definition": "Three lingual cusps (plaque grade 8).",
+    "svg": "assets/traits/svg/lingual_cusp_variation__8.svg"
+   },
+   {
+    "grade": "9",
+    "code": 9,
+    "label": "9",
+    "definition": "Three lingual cusps (plaque grade 9).",
+    "svg": "assets/traits/svg/lingual_cusp_variation__9.svg"
+   }
+  ],
+  "breakpoint": "Plaque grades 2–9, that is, two or three lingual cusps.",
+  "irish2020": "2–9",
+  "note": "The book also gives a short count: 1 cusp for plaque grades 0–1, 2 cusps for 2–7, 3 cusps for 8–9. The app stores the plaque grade and the Excel file works out the count.",
+  "level": "tooth",
+  "applies": [
+   "LP3",
+   "LP4"
+  ],
+  "key_teeth": [
+   "LP4"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "LP4": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ },
+ {
+  "id": "tomes_root",
+  "name": "Tomes' root",
+  "group": "Premolars",
+  "teeth": "LP1",
+  "key_tooth": "LP1",
+  "view": "mesial view",
+  "source": "Turner et al. 1991; Scott & Irish 2017 ch. 38",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The mesial face of the root has a shallow groove or none.",
+    "svg": "assets/traits/svg/tomes_root__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A shallow V-shaped groove between the root cones.",
+    "svg": "assets/traits/svg/tomes_root__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "A deeper V-shaped groove.",
+    "svg": "assets/traits/svg/tomes_root__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "A deep groove that runs along at least a third of the root.",
+    "svg": "assets/traits/svg/tomes_root__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "Deep grooves on both the mesial and the distal faces of the root.",
+    "svg": "assets/traits/svg/tomes_root__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "The root has split: a large buccal root and a smaller mesiolingual one.",
+    "svg": "assets/traits/svg/tomes_root__5.svg"
+   }
+  ],
+  "breakpoint": "Only grade 5 is a real second root. Grades 1–3 are grooves.",
+  "irish2020": "3–5",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "LP3"
+  ],
+  "key_teeth": [
+   "LP3"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "LP3": [
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "id": "metacone",
+  "name": "Metacone",
+  "group": "Upper molars",
+  "teeth": "UM1, UM2, UM3",
+  "key_tooth": "UM3",
+  "view": "occlusal view",
+  "source": "Turner et al. 1991; Scott & Irish 2017 ch. 13",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "No metacone.",
+    "svg": "assets/traits/svg/metacone__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "Only a ridge where the metacone would sit, with no free tip.",
+    "svg": "assets/traits/svg/metacone__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "A faint cuspule with its own free tip.",
+    "svg": "assets/traits/svg/metacone__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "A weak cusp.",
+    "svg": "assets/traits/svg/metacone__3.svg"
+   },
+   {
+    "grade": "3.5",
+    "code": 4,
+    "label": "4 = 3.5",
+    "definition": "Halfway between grades 3 and 4.",
+    "svg": "assets/traits/svg/metacone__4.svg"
+   },
+   {
+    "grade": "4",
+    "code": 5,
+    "label": "5 = 4",
+    "definition": "A large cusp.",
+    "svg": "assets/traits/svg/metacone__5.svg"
+   },
+   {
+    "grade": "5",
+    "code": 6,
+    "label": "6 = 5",
+    "definition": "A very large cusp, the size of a big UM1 hypocone.",
+    "svg": "assets/traits/svg/metacone__6.svg"
+   }
+  ],
+  "breakpoint": "Not given in the book.",
+  "irish2020": null,
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UM1",
+   "UM2",
+   "UM3"
+  ],
+  "key_teeth": [
+   "UM3"
+  ],
+  "nominal": false,
+  "renumbered": true,
+  "irish2020_codes": {}
+ },
+ {
+  "id": "hypocone",
+  "name": "Hypocone",
+  "group": "Upper molars",
+  "teeth": "UM1, UM2, UM3",
+  "key_tooth": "UM2",
+  "view": "occlusal view",
+  "source": "Larsen 1978, Turner et al. 1991; Scott & Irish 2017 ch. 14",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "No hypocone: the tooth has three cusps.",
+    "svg": "assets/traits/svg/hypocone__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "Just a faint outline on the distolingual side of the trigon.",
+    "svg": "assets/traits/svg/hypocone__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "A small cone-shaped cuspule with a free tip.",
+    "svg": "assets/traits/svg/hypocone__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "Smaller than usual but with its normal oval shape and a free tip.",
+    "svg": "assets/traits/svg/hypocone__3.svg"
+   },
+   {
+    "grade": "3.5",
+    "code": 4,
+    "label": "4 = 3.5",
+    "definition": "Still reduced, but moderate rather than slight.",
+    "svg": "assets/traits/svg/hypocone__4.svg"
+   },
+   {
+    "grade": "4",
+    "code": 5,
+    "label": "5 = 4",
+    "definition": "A well formed hypocone.",
+    "svg": "assets/traits/svg/hypocone__5.svg"
+   },
+   {
+    "grade": "5",
+    "code": 6,
+    "label": "6 = 5",
+    "definition": "A very large hypocone, as big as the trigon cusps or bigger.",
+    "svg": "assets/traits/svg/hypocone__6.svg"
+   }
+  ],
+  "breakpoint": "Scott & Turner (1997) count grades 0–1 (a three-cusped UM2) so that their figures can be compared with studies that use Dahlberg's standard. To estimate how often upper molars have four cusps, use grades 2–6 instead.",
+  "irish2020": "3–5",
+  "note": "The book numbers the plaque grades 0–6 (3.5 becomes 4, 4 becomes 5, 5 becomes 6). Those are the codes the app stores, and it shows the plaque grade next to each one.",
+  "level": "tooth",
+  "applies": [
+   "UM1",
+   "UM2",
+   "UM3"
+  ],
+  "key_teeth": [
+   "UM2"
+  ],
+  "nominal": false,
+  "renumbered": true,
+  "irish2020_codes": {
+   "UM2": [
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "bifurcated_hypocone",
+  "name": "Bifurcated hypocone",
+  "group": "Upper molars",
+  "teeth": "UM1, UM2, UM3",
+  "key_tooth": "UM2",
+  "view": "occlusal view",
+  "source": "Scott & Irish 2017 ch. 15",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The hypocone is in one piece.",
+    "svg": "assets/traits/svg/bifurcated_hypocone__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A clear groove splits the hypocone into two parts of roughly the same size.",
+    "svg": "assets/traits/svg/bifurcated_hypocone__1.svg"
+   }
+  ],
+  "breakpoint": "Grade 1.",
+  "irish2020": null,
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UM1",
+   "UM2",
+   "UM3"
+  ],
+  "key_teeth": [
+   "UM2"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {}
+ },
+ {
+  "id": "cusp5_um",
+  "name": "Cusp 5 (metaconule)",
+  "group": "Upper molars",
+  "teeth": "UM1, UM2, UM3",
+  "key_tooth": "UM1",
+  "view": "occlusal view",
+  "source": "Harris & Bailit 1980; Scott & Irish 2017 ch. 16",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "Not present. A single vertical groove runs down the distal face between the hypocone and the metacone.",
+    "svg": "assets/traits/svg/cusp5_um__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A slight conule.",
+    "svg": "assets/traits/svg/cusp5_um__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "A trace conule.",
+    "svg": "assets/traits/svg/cusp5_um__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "A small cuspule.",
+    "svg": "assets/traits/svg/cusp5_um__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "A small cusp.",
+    "svg": "assets/traits/svg/cusp5_um__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "A medium-sized cusp.",
+    "svg": "assets/traits/svg/cusp5_um__5.svg"
+   }
+  ],
+  "breakpoint": "1+. Leave worn teeth unscored.",
+  "irish2020": "2–5",
+  "note": "The book lists grade 1 as \"slight\" and grade 2 as \"trace\". The app keeps that order.",
+  "level": "tooth",
+  "applies": [
+   "UM1",
+   "UM2",
+   "UM3"
+  ],
+  "key_teeth": [
+   "UM1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UM1": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "id": "protoconule",
+  "name": "Protoconule",
+  "group": "Upper molars",
+  "teeth": "UM1",
+  "key_tooth": "UM1",
+  "view": "occlusal view",
+  "source": "Kanazawa et al. 1990; Scott & Irish 2017 ch. 17",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "Not present.",
+    "svg": "assets/traits/svg/protoconule__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A tubercle on the mesial marginal ridge, joined to the protocone.",
+    "svg": "assets/traits/svg/protoconule__1.svg"
+   }
+  ],
+  "breakpoint": "Presence.",
+  "irish2020": null,
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UM1"
+  ],
+  "key_teeth": [
+   "UM1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {}
+ },
+ {
+  "id": "mesial_accessory_tubercle",
+  "name": "Mesial accessory tubercle",
+  "group": "Upper molars",
+  "teeth": "UM1",
+  "key_tooth": "UM1",
+  "view": "occlusal view",
+  "source": "Kanazawa et al. 1990; Scott & Irish 2017 ch. 17",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "Not present.",
+    "svg": "assets/traits/svg/mesial_accessory_tubercle__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A tubercle on the mesial marginal ridge, sitting between the protoconule and the mesial paracone tubercle.",
+    "svg": "assets/traits/svg/mesial_accessory_tubercle__1.svg"
+   }
+  ],
+  "breakpoint": "Presence.",
+  "irish2020": null,
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UM1"
+  ],
+  "key_teeth": [
+   "UM1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {}
+ },
+ {
+  "id": "mesial_paracone_tubercle",
+  "name": "Mesial paracone tubercle",
+  "group": "Upper molars",
+  "teeth": "UM1",
+  "key_tooth": "UM1",
+  "view": "occlusal view",
+  "source": "Kanazawa et al. 1990; Scott & Irish 2017 ch. 17",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "Not present.",
+    "svg": "assets/traits/svg/mesial_paracone_tubercle__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A tubercle on the mesial marginal ridge, joined to the paracone.",
+    "svg": "assets/traits/svg/mesial_paracone_tubercle__1.svg"
+   }
+  ],
+  "breakpoint": "Presence.",
+  "irish2020": null,
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UM1"
+  ],
+  "key_teeth": [
+   "UM1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {}
+ },
+ {
+  "id": "carabelli",
+  "name": "Carabelli's trait",
+  "group": "Upper molars",
+  "teeth": "UM1, UM2, UM3",
+  "key_tooth": "UM1",
+  "view": "lingual view",
+  "source": "Dahlberg 1956; Scott & Irish 2017 ch. 18",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The lingual face of the protocone is smooth, with no groove or pit.",
+    "svg": "assets/traits/svg/carabelli__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A vertical groove with a slight bulge on its distal side.",
+    "svg": "assets/traits/svg/carabelli__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "A pit.",
+    "svg": "assets/traits/svg/carabelli__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "A small Y-shaped hollow, clearer than grades 1 and 2.",
+    "svg": "assets/traits/svg/carabelli__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "The biggest form that still has no free tip: a large Y, sometimes called a \"bird wing\".",
+    "svg": "assets/traits/svg/carabelli__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "A small tubercle with a free tip.",
+    "svg": "assets/traits/svg/carabelli__5.svg"
+   },
+   {
+    "grade": "6",
+    "code": 6,
+    "label": "6",
+    "definition": "A medium tubercle with a free tip.",
+    "svg": "assets/traits/svg/carabelli__6.svg"
+   },
+   {
+    "grade": "7",
+    "code": 7,
+    "label": "7",
+    "definition": "A large tubercle with a free tip.",
+    "svg": "assets/traits/svg/carabelli__7.svg"
+   }
+  ],
+  "breakpoint": "Some authors count 2+. Scott & Turner (1997) count 5–7.",
+  "irish2020": "3–7",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UM1",
+   "UM2",
+   "UM3"
+  ],
+  "key_teeth": [
+   "UM1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UM1": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ },
+ {
+  "id": "parastyle",
+  "name": "Parastyle",
+  "group": "Upper molars",
+  "teeth": "UM1, UM2, UM3",
+  "key_tooth": "UM3",
+  "view": "buccal view",
+  "source": "Turner et al. 1991; Scott & Irish 2017 ch. 19",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The buccal faces of the paracone and metacone are smooth.",
+    "svg": "assets/traits/svg/parastyle__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A small pit close to the buccal groove.",
+    "svg": "assets/traits/svg/parastyle__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "A small cusp with no free tip.",
+    "svg": "assets/traits/svg/parastyle__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "A medium cusp with a free tip.",
+    "svg": "assets/traits/svg/parastyle__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "A large cusp with a free tip.",
+    "svg": "assets/traits/svg/parastyle__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "A very large cusp that may spread over both buccal cusps.",
+    "svg": "assets/traits/svg/parastyle__5.svg"
+   },
+   {
+    "grade": "6",
+    "code": 6,
+    "label": "6",
+    "definition": "A small peg-shaped crown fused to the root of UM2 or UM3 (paramolar tubercle).",
+    "svg": "assets/traits/svg/parastyle__6.svg"
+   }
+  ],
+  "breakpoint": "2+.",
+  "irish2020": "3–5",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UM1",
+   "UM2",
+   "UM3"
+  ],
+  "key_teeth": [
+   "UM3"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UM3": [
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "id": "enamel_extension",
+  "name": "Enamel extension",
+  "group": "Upper molars",
+  "teeth": "UM, LM (buccal)",
+  "key_tooth": "UM1",
+  "view": "buccal view",
+  "source": "Pedersen 1949, Turner et al. 1991; Scott & Irish 2017 ch. 20",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The enamel border at the neck runs straight.",
+    "svg": "assets/traits/svg/enamel_extension__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "The enamel dips about 1 mm toward the root fork.",
+    "svg": "assets/traits/svg/enamel_extension__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "The enamel dips about 2 mm toward the root fork.",
+    "svg": "assets/traits/svg/enamel_extension__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "The enamel dips 4 mm or more toward the root fork.",
+    "svg": "assets/traits/svg/enamel_extension__3.svg"
+   }
+  ],
+  "breakpoint": "2+. Enamel pearls are a different trait and do not count here.",
+  "irish2020": "1–3",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UM1",
+   "UM2",
+   "UM3",
+   "LM1",
+   "LM2",
+   "LM3"
+  ],
+  "key_teeth": [
+   "UM1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UM1": [
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ {
+  "id": "um_root_number",
+  "name": "Upper molar root number",
+  "group": "Upper molars",
+  "teeth": "UM1, UM2, UM3",
+  "key_tooth": "UM2",
+  "view": "buccal view",
+  "source": "Scott & Irish 2017 ch. 22",
+  "grades": [
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "One root. Only grooves mark the root cones.",
+    "svg": "assets/traits/svg/um_root_number__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "Two roots: one stands free and the other two are fused.",
+    "svg": "assets/traits/svg/um_root_number__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "Three roots, each free for at least a quarter to a third of the root length.",
+    "svg": "assets/traits/svg/um_root_number__3.svg"
+   }
+  ],
+  "breakpoint": "A three-rooted UM2. You can score it from the sockets when thin bone clearly separates three roots.",
+  "irish2020": "3",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UM1",
+   "UM2",
+   "UM3"
+  ],
+  "key_teeth": [
+   "UM2"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UM2": [
+    3
+   ]
+  }
+ },
+ {
+  "id": "prm_m3",
+  "name": "Pegged, reduced or missing third molar",
+  "group": "Upper molars",
+  "teeth": "UM3, LM3",
+  "key_tooth": "UM3",
+  "view": "occlusal view",
+  "source": "Scott & Irish 2017 ch. 24",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The third molar is there and looks normal.",
+    "svg": "assets/traits/svg/prm_m3__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "Reduced: about half the usual size, still with two or more cusps.",
+    "svg": "assets/traits/svg/prm_m3__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "A peg with a single cusp.",
+    "svg": "assets/traits/svg/prm_m3__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "The third molar never formed (congenital absence).",
+    "svg": "assets/traits/svg/prm_m3__3.svg"
+   }
+  ],
+  "breakpoint": "Record each form. Comparisons often lump them together. Score absence only in adults, 20 years or older.",
+  "irish2020": "3 (absent)",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "UM3",
+   "LM3"
+  ],
+  "key_teeth": [
+   "UM3"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "UM3": [
+    3
+   ]
+  }
+ },
+ {
+  "id": "anterior_fovea",
+  "name": "Anterior fovea",
+  "group": "Lower molars",
+  "teeth": "LM1, LM2, LM3",
+  "key_tooth": "LM1",
+  "view": "occlusal view",
+  "source": "Turner et al. 1991; Scott & Irish 2017 ch. 28",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "Not present.",
+    "svg": "assets/traits/svg/anterior_fovea__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A faint hollow, with a weak mesial marginal ridge.",
+    "svg": "assets/traits/svg/anterior_fovea__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "The trigonid ridges and the marginal ridge are more developed.",
+    "svg": "assets/traits/svg/anterior_fovea__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "Strong trigonid ridges and a well formed marginal ridge enclose a clear fovea.",
+    "svg": "assets/traits/svg/anterior_fovea__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "Strong ridges around a sharply defined fovea.",
+    "svg": "assets/traits/svg/anterior_fovea__4.svg"
+   }
+  ],
+  "breakpoint": "3–4.",
+  "irish2020": "2–4",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "LM1",
+   "LM2",
+   "LM3"
+  ],
+  "key_teeth": [
+   "LM1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "LM1": [
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ {
+  "id": "groove_pattern",
+  "name": "Groove pattern",
+  "group": "Lower molars",
+  "teeth": "LM1, LM2, LM3",
+  "key_tooth": "LM2",
+  "view": "occlusal view",
+  "source": "Gregory & Hellman 1926; Scott & Irish 2017 ch. 30",
+  "grades": [
+   {
+    "grade": "X",
+    "code": 1,
+    "label": "1 = X",
+    "definition": "Cusps 1 and 4 touch.",
+    "svg": "assets/traits/svg/groove_pattern__1.svg"
+   },
+   {
+    "grade": "Y",
+    "code": 2,
+    "label": "2 = Y",
+    "definition": "Cusps 2 and 3 touch.",
+    "svg": "assets/traits/svg/groove_pattern__2.svg"
+   },
+   {
+    "grade": "+",
+    "code": 3,
+    "label": "3 = +",
+    "definition": "Cusps 1, 2, 3 and 4 all meet at a single point.",
+    "svg": "assets/traits/svg/groove_pattern__3.svg"
+   }
+  ],
+  "breakpoint": "How often LM2 shows the Y pattern.",
+  "irish2020": "Y",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "LM1",
+   "LM2",
+   "LM3"
+  ],
+  "key_teeth": [
+   "LM2"
+  ],
+  "nominal": true,
+  "renumbered": true,
+  "irish2020_codes": {
+   "LM2": [
+    2
+   ]
+  }
+ },
+ {
+  "id": "cusp_number",
+  "name": "Cusp number",
+  "group": "Lower molars",
+  "teeth": "LM1, LM2, LM3",
+  "key_tooth": "LM1, LM2",
+  "view": "occlusal view",
+  "source": "Turner et al. 1991",
+  "grades": [
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "Four cusps, with no hypoconulid.",
+    "svg": "assets/traits/svg/cusp_number__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "Five cusps.",
+    "svg": "assets/traits/svg/cusp_number__5.svg"
+   },
+   {
+    "grade": "6",
+    "code": 6,
+    "label": "6",
+    "definition": "Six cusps: cusp 6 is present.",
+    "svg": "assets/traits/svg/cusp_number__6.svg"
+   }
+  ],
+  "breakpoint": "Six cusps on LM1; five or more on LM2.",
+  "irish2020": "LM1 6; LM2 5–6",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "LM1",
+   "LM2",
+   "LM3"
+  ],
+  "key_teeth": [
+   "LM1",
+   "LM2"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "LM1": [
+    6
+   ],
+   "LM2": [
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "cusp5_lm",
+  "name": "Cusp 5 (hypoconulid)",
+  "group": "Lower molars",
+  "teeth": "LM1, LM2, LM3",
+  "key_tooth": "LM2",
+  "view": "occlusal view",
+  "source": "Turner et al. 1991; Scott & Irish 2017 ch. 32",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "No hypoconulid: the tooth has four cusps.",
+    "svg": "assets/traits/svg/cusp5_lm__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A trace of a hypoconulid.",
+    "svg": "assets/traits/svg/cusp5_lm__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "A slight hypoconulid.",
+    "svg": "assets/traits/svg/cusp5_lm__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "A moderate hypoconulid.",
+    "svg": "assets/traits/svg/cusp5_lm__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "A strong hypoconulid.",
+    "svg": "assets/traits/svg/cusp5_lm__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "A very large hypoconulid.",
+    "svg": "assets/traits/svg/cusp5_lm__5.svg"
+   }
+  ],
+  "breakpoint": "1+: a hypoconulid of any size makes the tooth five-cusped. Scott & Turner (1997) look at the other side and report how often LM1 and LM2 have four cusps, which shows how far a group has moved from the five-cusped lower molar of hominoids and early hominins.",
+  "irish2020": null,
+  "note": "Also called cusp 5 (Gregory & Hellman) or hypoconulid (Osborn).",
+  "level": "tooth",
+  "applies": [
+   "LM1",
+   "LM2",
+   "LM3"
+  ],
+  "key_teeth": [
+   "LM2"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {}
+ },
+ {
+  "id": "cusp6",
+  "name": "Cusp 6 (entoconulid)",
+  "group": "Lower molars",
+  "teeth": "LM1, LM2, LM3",
+  "key_tooth": "LM1",
+  "view": "occlusal view",
+  "source": "Turner et al. 1969; Scott & Irish 2017 ch. 36",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "Not present.",
+    "svg": "assets/traits/svg/cusp6__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "Cusp 6 is less than half the size of cusp 5.",
+    "svg": "assets/traits/svg/cusp6__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "Cusp 6 is about half the size of cusp 5.",
+    "svg": "assets/traits/svg/cusp6__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "Cusps 5 and 6 are about the same size.",
+    "svg": "assets/traits/svg/cusp6__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "Cusp 6 is a little bigger than cusp 5.",
+    "svg": "assets/traits/svg/cusp6__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "Cusp 6 is much bigger than cusp 5.",
+    "svg": "assets/traits/svg/cusp6__5.svg"
+   }
+  ],
+  "breakpoint": "1+. Score it only when cusp 5 is present.",
+  "irish2020": null,
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "LM1",
+   "LM2",
+   "LM3"
+  ],
+  "key_teeth": [
+   "LM1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {}
+ },
+ {
+  "id": "cusp7",
+  "name": "Cusp 7 (metaconulid)",
+  "group": "Lower molars",
+  "teeth": "LM1, LM2, LM3",
+  "key_tooth": "LM1",
+  "view": "occlusal view",
+  "source": "Turner et al. 1970; Scott & Irish 2017 ch. 37",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "No extra cusp between cusps 2 and 4.",
+    "svg": "assets/traits/svg/cusp7__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A small wedge-shaped cusp between cusps 2 and 4.",
+    "svg": "assets/traits/svg/cusp7__1.svg"
+   },
+   {
+    "grade": "1A",
+    "code": 2,
+    "label": "2 = 1A",
+    "definition": "No wedge, but a groove on the lingual face of cusp 2.",
+    "svg": "assets/traits/svg/cusp7__2.svg"
+   },
+   {
+    "grade": "2",
+    "code": 3,
+    "label": "3 = 2",
+    "definition": "A clear but small cusp.",
+    "svg": "assets/traits/svg/cusp7__3.svg"
+   },
+   {
+    "grade": "3",
+    "code": 4,
+    "label": "4 = 3",
+    "definition": "A medium cusp.",
+    "svg": "assets/traits/svg/cusp7__4.svg"
+   },
+   {
+    "grade": "4",
+    "code": 5,
+    "label": "5 = 4",
+    "definition": "A large cusp.",
+    "svg": "assets/traits/svg/cusp7__5.svg"
+   }
+  ],
+  "breakpoint": "1+, leaving out 1A.",
+  "irish2020": "2–4",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "LM1",
+   "LM2",
+   "LM3"
+  ],
+  "key_teeth": [
+   "LM1"
+  ],
+  "nominal": false,
+  "renumbered": true,
+  "irish2020_codes": {
+   "LM1": [
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "id": "deflecting_wrinkle",
+  "name": "Deflecting wrinkle",
+  "group": "Lower molars",
+  "teeth": "LM1",
+  "key_tooth": "LM1",
+  "view": "occlusal view",
+  "source": "Turner et al. 1991; Scott & Irish 2017 ch. 33",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The central ridge of the metaconid runs straight to the central fossa.",
+    "svg": "assets/traits/svg/deflecting_wrinkle__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "The ridge is straight but pinched in at its middle.",
+    "svg": "assets/traits/svg/deflecting_wrinkle__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "The ridge bends at its middle toward the central fossa, but does not reach the hypoconid.",
+    "svg": "assets/traits/svg/deflecting_wrinkle__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "The ridge bends sharply at its middle and reaches the hypoconid.",
+    "svg": "assets/traits/svg/deflecting_wrinkle__3.svg"
+   }
+  ],
+  "breakpoint": "2+.",
+  "irish2020": "2–3",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "LM1"
+  ],
+  "key_teeth": [
+   "LM1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "LM1": [
+    2,
+    3
+   ]
+  }
+ },
+ {
+  "id": "distal_trigonid_crest",
+  "name": "Distal trigonid crest",
+  "group": "Lower molars",
+  "teeth": "LM1, LM2, LM3",
+  "key_tooth": "LM1",
+  "view": "occlusal view",
+  "source": "Hanihara 1961; Scott & Irish 2017 ch. 34",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "Not present.",
+    "svg": "assets/traits/svg/distal_trigonid_crest__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "The distal ridges of the protoconid and the metaconid join up across the groove between them.",
+    "svg": "assets/traits/svg/distal_trigonid_crest__1.svg"
+   }
+  ],
+  "breakpoint": "Presence.",
+  "irish2020": "present",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "LM1",
+   "LM2",
+   "LM3"
+  ],
+  "key_teeth": [
+   "LM1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "LM1": [
+    1
+   ]
+  }
+ },
+ {
+  "id": "mid_trigonid_crest",
+  "name": "Mid-trigonid crest",
+  "group": "Lower molars",
+  "teeth": "LM1, LM2, LM3",
+  "key_tooth": "LM1, LM2",
+  "view": "occlusal view",
+  "source": "Scott & Irish 2017 ch. 34",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "Not present.",
+    "svg": "assets/traits/svg/mid_trigonid_crest__0.svg"
+   },
+   {
+    "grade": "1A",
+    "code": 1,
+    "label": "1 = 1A",
+    "definition": "A crest links the tips of the protoconid and metaconid, as in the first form on the plaque.",
+    "svg": "assets/traits/svg/mid_trigonid_crest__1.svg"
+   },
+   {
+    "grade": "1B",
+    "code": 2,
+    "label": "2 = 1B",
+    "definition": "A crest links the tips of the protoconid and metaconid, as in the second form on the plaque.",
+    "svg": "assets/traits/svg/mid_trigonid_crest__2.svg"
+   }
+  ],
+  "breakpoint": "Presence.",
+  "irish2020": null,
+  "note": "The book does not say in words how 1A differs from 1B. Compare the tooth with the plaque.",
+  "level": "tooth",
+  "applies": [
+   "LM1",
+   "LM2",
+   "LM3"
+  ],
+  "key_teeth": [
+   "LM1",
+   "LM2"
+  ],
+  "nominal": false,
+  "renumbered": true,
+  "irish2020_codes": {}
+ },
+ {
+  "id": "protostylid",
+  "name": "Protostylid",
+  "group": "Lower molars",
+  "teeth": "LM1, LM2, LM3",
+  "key_tooth": "LM1",
+  "view": "buccal view",
+  "source": "Dahlberg 1956; Scott & Irish 2017 ch. 35",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The buccal face has no pit and nothing raised on it.",
+    "svg": "assets/traits/svg/protostylid__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A pit, small or large, in the buccal groove at about mid-crown, between the protoconid and the hypoconid.",
+    "svg": "assets/traits/svg/protostylid__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "A very slight bulge, with a groove that leaves the buccal groove and runs toward mesial.",
+    "svg": "assets/traits/svg/protostylid__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "A slight raised form on the mesiobuccal cusp.",
+    "svg": "assets/traits/svg/protostylid__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "A moderate raised form on the mesiobuccal cusp.",
+    "svg": "assets/traits/svg/protostylid__4.svg"
+   },
+   {
+    "grade": "5",
+    "code": 5,
+    "label": "5",
+    "definition": "A strong raised form on the mesiobuccal cusp.",
+    "svg": "assets/traits/svg/protostylid__5.svg"
+   },
+   {
+    "grade": "6",
+    "code": 6,
+    "label": "6",
+    "definition": "A very strong raised form on the mesiobuccal cusp.",
+    "svg": "assets/traits/svg/protostylid__6.svg"
+   },
+   {
+    "grade": "7",
+    "code": 7,
+    "label": "7",
+    "definition": "The fullest form: a tubercle.",
+    "svg": "assets/traits/svg/protostylid__7.svg"
+   }
+  ],
+  "breakpoint": "Not given in the book.",
+  "irish2020": "3–6",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "LM1",
+   "LM2",
+   "LM3"
+  ],
+  "key_teeth": [
+   "LM1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "LM1": [
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ {
+  "id": "lm_root_number",
+  "name": "Lower molar root number",
+  "group": "Lower molars",
+  "teeth": "LM1, LM2, LM3",
+  "key_tooth": "LM2",
+  "view": "buccal view",
+  "source": "Turner 1967; Scott & Irish 2017 ch. 41",
+  "grades": [
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "One root: the mesial and distal roots are fused on the buccal side, the lingual side or both (C-shaped).",
+    "svg": "assets/traits/svg/lm_root_number__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "Two roots, free for at least a quarter to a third of the root length.",
+    "svg": "assets/traits/svg/lm_root_number__2.svg"
+   }
+  ],
+  "breakpoint": "Roots fused all the way to the tip count as one root.",
+  "irish2020": "2",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "LM1",
+   "LM2",
+   "LM3"
+  ],
+  "key_teeth": [
+   "LM2"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "LM2": [
+    2
+   ]
+  }
+ },
+ {
+  "id": "three_rooted_lm",
+  "name": "Three-rooted lower molar",
+  "group": "Lower molars",
+  "teeth": "LM1, LM2, LM3",
+  "key_tooth": "LM1",
+  "view": "lingual view",
+  "source": "Turner 1971; Scott & Irish 2017 ch. 40",
+  "grades": [
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "A single root.",
+    "svg": "assets/traits/svg/three_rooted_lm__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "Two roots, mesial and distal.",
+    "svg": "assets/traits/svg/three_rooted_lm__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "Three roots: there is an extra, smaller root on the distolingual side.",
+    "svg": "assets/traits/svg/three_rooted_lm__3.svg"
+   }
+  ],
+  "breakpoint": "A distolingual root is present. A distal root that is only split halfway does not count.",
+  "irish2020": "3",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "LM1",
+   "LM2",
+   "LM3"
+  ],
+  "key_teeth": [
+   "LM1"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "LM1": [
+    3
+   ]
+  }
+ },
+ {
+  "id": "torsomolar_angle",
+  "name": "Torsomolar angle",
+  "group": "Lower molars",
+  "teeth": "LM3",
+  "key_tooth": "LM3",
+  "view": "occlusal view",
+  "source": "Neiberger 1978; Scott & Irish 2017 ch. 42",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "LM3 lines up with LM1 and LM2, turned less than 10°.",
+    "svg": "assets/traits/svg/torsomolar_angle__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "LM3 is turned 10° or more, toward buccal or toward lingual.",
+    "svg": "assets/traits/svg/torsomolar_angle__1.svg"
+   }
+  ],
+  "breakpoint": "Presence. Score only fully erupted LM3s with finished roots, and not when crowding or drift explains the turn.",
+  "irish2020": "present",
+  "note": null,
+  "level": "tooth",
+  "applies": [
+   "LM3"
+  ],
+  "key_teeth": [
+   "LM3"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "LM3": [
+    1
+   ]
+  }
+ },
+ {
+  "id": "palatine_torus",
+  "name": "Palatine torus",
+  "group": "Jaws",
+  "teeth": "palate",
+  "key_tooth": "—",
+  "view": "inferior view of the palate",
+  "source": "Turner et al. 1991; Scott & Irish 2017 ch. 3",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "Not present.",
+    "svg": "assets/traits/svg/palatine_torus__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "Small: raised 1–2 mm.",
+    "svg": "assets/traits/svg/palatine_torus__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "Medium: raised 2–5 mm.",
+    "svg": "assets/traits/svg/palatine_torus__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "Marked: raised 5–10 mm and covering more of the palate.",
+    "svg": "assets/traits/svg/palatine_torus__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "Very marked: more than 10 mm high and wide.",
+    "svg": "assets/traits/svg/palatine_torus__4.svg"
+   }
+  ],
+  "breakpoint": "Not given in the book.",
+  "irish2020": "2–3",
+  "note": null,
+  "level": "individual",
+  "applies": [],
+  "key_teeth": [
+   "—"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "—": [
+    2,
+    3
+   ]
+  }
+ },
+ {
+  "id": "mandibular_torus",
+  "name": "Mandibular torus",
+  "group": "Jaws",
+  "teeth": "mandible",
+  "key_tooth": "—",
+  "view": "mandible from above",
+  "source": "Turner et al. 1991; Scott & Irish 2017 ch. 29",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "Not present. Check by running a finger along the bone.",
+    "svg": "assets/traits/svg/mandibular_torus__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "Small: a slight swelling below LC and LP1.",
+    "svg": "assets/traits/svg/mandibular_torus__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "Medium: bigger, sometimes split into two small lobes.",
+    "svg": "assets/traits/svg/mandibular_torus__2.svg"
+   },
+   {
+    "grade": "3",
+    "code": 3,
+    "label": "3",
+    "definition": "Marked: it runs from LC to LM1.",
+    "svg": "assets/traits/svg/mandibular_torus__3.svg"
+   },
+   {
+    "grade": "4",
+    "code": 4,
+    "label": "4",
+    "definition": "Very marked: it runs from LC to LM2, and the lobes almost meet.",
+    "svg": "assets/traits/svg/mandibular_torus__4.svg"
+   }
+  ],
+  "breakpoint": "2+. Do not mistake pleated thickening of the alveolar bone for a torus.",
+  "irish2020": "2–3",
+  "note": null,
+  "level": "individual",
+  "applies": [],
+  "key_teeth": [
+   "—"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "—": [
+    2,
+    3
+   ]
+  }
+ },
+ {
+  "id": "rocker_jaw",
+  "name": "Rocker jaw",
+  "group": "Jaws",
+  "teeth": "mandible",
+  "key_tooth": "—",
+  "view": "mandible from the side",
+  "source": "Scott & Irish 2017 ch. 31",
+  "grades": [
+   {
+    "grade": "0",
+    "code": 0,
+    "label": "0",
+    "definition": "The mandible sits steady on a flat table.",
+    "svg": "assets/traits/svg/rocker_jaw__0.svg"
+   },
+   {
+    "grade": "1",
+    "code": 1,
+    "label": "1",
+    "definition": "Almost a rocker: it rocks for about a second after a push.",
+    "svg": "assets/traits/svg/rocker_jaw__1.svg"
+   },
+   {
+    "grade": "2",
+    "code": 2,
+    "label": "2",
+    "definition": "A rocker: the lower border is curved enough that it keeps rocking for more than a second.",
+    "svg": "assets/traits/svg/rocker_jaw__2.svg"
+   }
+  ],
+  "breakpoint": "1+. Score adults only.",
+  "irish2020": "1–2",
+  "note": null,
+  "level": "individual",
+  "applies": [],
+  "key_teeth": [
+   "—"
+  ],
+  "nominal": false,
+  "renumbered": false,
+  "irish2020_codes": {
+   "—": [
+    1,
+    2
+   ]
+  }
+ }
+]

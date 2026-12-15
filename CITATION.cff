@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Dental Trait Recorder"
+abstract: >-
+  Desktop and Android application for recording dental morphological traits with the Arizona State
+  University Dental Anthropology System (ASUDAS). Grades are chosen on illustrations, for individuals
+  and isolated teeth, and exported to an Excel workbook with individual counts and selectable
+  breakpoints. Teams can share projects through their own server.
+authors:
+  - given-names: "Albert Epitíe"
+    family-names: "Dyowe Roig"
+    orcid: "https://orcid.org/0000-0002-2710-0816"
+    affiliation: "Jilin University"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/dyoweroig/DentalTraitRecorder"
+keywords:
+  - dental anthropology
+  - dental morphology
+  - ASUDAS
+  - nonmetric traits
+  - bioarchaeology
+  - data recording
